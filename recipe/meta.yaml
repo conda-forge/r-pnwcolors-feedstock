@@ -3,7 +3,7 @@
 
 package:
   name: r-pnwcolors
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: d2db440b2280bcd69ae931161fbd5abf473227cb5e73a3d1762cba4999a517de
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
